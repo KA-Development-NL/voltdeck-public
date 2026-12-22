@@ -34,7 +34,7 @@ Vergelijk de uitkomst met `SHA256SUMS.txt` bij dezelfde release.
 
 ## Wat het doet
 
-- Batterijniveaus in het systeemvak: één pictogram of één per apparaat, in vier stijlen.
+- Batterijniveaus in het systeemvak: één pictogram of één per apparaat, in vijf stijlen, met per apparaat een eigen pictogram (bijvoorbeeld een toetsenbordje met een batterijtje).
 - Een snelpaneel bij de taakbalk, een minidashboard met sneltoets en bureaubladwidgets.
 - Meldingen bij laag en kritiek, zonder herhalingen, met stille uren en een gamemodus.
 - Geschiedenis met grafieken, inzichten (wanneer is het leeg?) en "Klaar om te gamen/werken".

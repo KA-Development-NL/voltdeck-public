@@ -8,7 +8,7 @@ Eerste versie.
 
 - **Batterijniveaus van draadloze apparaten** in het systeemvak, een snelpaneel en een volledige app: Bluetooth (ook LE), Logitech-ontvangers (HID++), ASTRO A50, SteelSeries Arctis, Xbox- en PlayStation-controllers en de laptopaccu. Razer, HyperX Cloud Flight en Nintendo-controllers zijn experimenteel. Op echte hardware getest: ASTRO A50 (Gen 4), BlueBuilt-muis, X98-toetsenbord en soundcore P30i; de rest is gebouwd op gedocumenteerde protocollen. Zie het compatibiliteitsoverzicht.
 - **Eerlijke weergave:** je ziet altijd of een niveau exact, grof (stappen), geschat of laatst bekend is. Voltdeck verzint nooit een percentage.
-- **Systeemvak:** één pictogram of één per apparaat, vier stijlen (getal, cel, pictogram, ring), kleur volgens status of effen; herstelt zichzelf na een herstart van Verkenner.
+- **Systeemvak:** één pictogram of één per apparaat, vijf stijlen (apparaat met batterijtje, symbool, ring, cel, getal), per apparaat een eigen stijl met een symbool dat bij het apparaat past (toetsenbord, muis, headset, koptelefoon, oordopjes, controller, trackpad, stylus …), kleur volgens status of effen; herstelt zichzelf na een herstart van Verkenner.
 - **Snelpaneel** bij de taakbalk in vijf indelingen, **minidashboard** met sneltoets (zonder iets in games te injecteren) en **bureaubladwidgets**.
 - **Meldingen** bij laag en kritiek, met marge tegen heen-en-weer, wachttijd, herinneringen, stille uren, Windows-focus en gamemodus. Geen meldingen over verouderde waarden van apparaten die uit staan.
 - **Geschiedenis** met gaten waar Voltdeck niet draaide, tijdlijn, vergelijken, export (CSV/JSON), back-up en terugzetten.

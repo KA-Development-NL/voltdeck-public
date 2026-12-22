@@ -34,7 +34,7 @@ Compare the result with `SHA256SUMS.txt` in the same release.
 
 ## What it does
 
-- Battery levels in the notification area: one icon or one per device, in four styles.
+- Battery levels in the notification area: one icon or one per device, in five styles, with an icon of its own per device (for example a small keyboard with a battery).
 - A quick panel by the taskbar, a mini dashboard with a shortcut and desktop widgets.
 - Notifications for low and critical, without repeats, with quiet hours and a game mode.
 - History with charts, insights (when will it run out?) and "Ready to game/work".
