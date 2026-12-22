@@ -1,0 +1,20 @@
+name: Idee voorstellen / Suggest an idea
+description: Iets wat Voltdeck beter zou maken / Something that would make Voltdeck better
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Waar loop je tegenaan? / What problem would this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Wat zou je willen? / What would you like?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Andere oplossingen die je bekeek / Alternatives you considered

@@ -1,0 +1,53 @@
+name: Probleem melden / Report a problem
+description: Iets werkt niet zoals verwacht / Something doesn't work as expected
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Dank je! Zet geen persoonlijke gegevens in deze openbare melding.
+        Thanks! Please don't put personal data in this public report.
+  - type: input
+    id: version
+    attributes:
+      label: Voltdeck-versie / version
+      description: Help › Over / Help › About
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows-versie / version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Wat gebeurde er? / What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Wat verwachtte je? / What did you expect?
+  - type: textarea
+    id: steps
+    attributes:
+      label: Hoe kunnen we het herhalen? / Steps to reproduce
+      placeholder: |
+        1.
+        2.
+  - type: input
+    id: device
+    attributes:
+      label: Apparaat (merk en model) / Device (brand and model)
+      description: Als het om een bepaald apparaat gaat / If it concerns a specific device
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnose / Diagnostics
+      description: |
+        Help › Diagnose › Diagnose exporteren, en sleep het bestand hierheen. Bevat geen serienummers of gebruikersnaam.
+        Help › Diagnostics › Export diagnostics, then drag the file here. Contains no serial numbers or user name.

@@ -1,0 +1,49 @@
+name: Apparaat aanvragen / Request a device
+description: Een apparaat dat Voltdeck nog niet (goed) uitleest / A device Voltdeck doesn't read (well) yet
+labels: ["device"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Voltdeck leest alleen apparaten met een bekend of gedocumenteerd batterijprotocol en stuurt onbekende apparaten nooit blind opdrachten.
+        Voltdeck only reads devices with a known or documented battery protocol and never sends blind commands to unknown devices.
+  - type: input
+    id: model
+    attributes:
+      label: Merk en model / Brand and model
+      placeholder: "Logitech G Pro X Superlight 2"
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: Verbinding / Connection
+      multiple: true
+      options:
+        - Bluetooth
+        - USB-ontvanger / USB receiver (dongle)
+        - USB-kabel / USB cable
+        - Anders / Other
+    validations:
+      required: true
+  - type: dropdown
+    id: shows
+    attributes:
+      label: Wat toont Voltdeck nu? / What does Voltdeck show now?
+      options:
+        - Niets, apparaat niet gevonden / Nothing, device not found
+        - Gevonden, maar zonder batterij / Found, but no battery
+        - Een onjuist niveau / A wrong level
+    validations:
+      required: true
+  - type: input
+    id: ids
+    attributes:
+      label: USB-id (VID:PID), als je die weet / if you know it
+      description: Apparaatbeheer › apparaat › Details › Hardware-id's / Device Manager › device › Details › Hardware Ids
+      placeholder: "046D:C547"
+  - type: textarea
+    id: other
+    attributes:
+      label: Toont andere software het niveau wel? / Does other software show the level?
+      description: Bijvoorbeeld de app van de fabrikant / For example the manufacturer's app
