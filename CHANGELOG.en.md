@@ -2,6 +2,11 @@
 
 All notable changes to Voltdeck. Nederlands: [CHANGELOG.md](CHANGELOG.md).
 
+## 1.0.1
+
+- **Works alongside A50 Wireless Manager:** both KA Development apps can now run at the same time. They take turns asking the ASTRO A50 (Gen 4), so neither can pick up the other's answer. When A50 Wireless Manager is busy (for example repairing firmware), Voltdeck skips that round, keeps the last value and says so calmly on the device page instead of showing an error.
+- Device notes (under Diagnostics) are now written in plain language.
+
 ## 1.0.0
 
 First release.
